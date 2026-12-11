@@ -4,4 +4,5 @@ Jeg går **IT2**, og denne siden er skrevet i *Markdown*.
 - WarThunder
 - Pasta
 - Fysikk
+
 Se også [GitHub-profilen min](https://github.com/Liekor).
